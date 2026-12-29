@@ -3,22 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#FAF5EC">
+  <meta name="theme-color" content="#FCFBF7">
   <title>支援中心｜河馬眼睛 App 支援與常見問題｜海馬博一</title>
-  <meta name="description" content="海馬博一支援中心：河馬眼睛 App 的聯絡方式、問題回報與常見問題（FAQ）。支援信箱 dev@kaibaboy.com.tw，一般於 3 個工作天內回覆。">
+  <meta name="description" content="河馬眼睛 App 的常見問題、問題回報與聯絡方式：燈號怎麼判定、過敏提醒、點數與 Hippo Plus。支援信箱 dev@kaibaboy.com.tw，一般於 3 個工作天內回覆。">
   <link rel="canonical" href="https://kaibaboy.com.tw/support/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="支援中心｜河馬眼睛 App 支援與常見問題">
   <meta property="og:description" content="河馬眼睛 App 的聯絡方式、問題回報與常見問題。支援信箱 dev@kaibaboy.com.tw。">
   <meta property="og:url" content="https://kaibaboy.com.tw/support/">
   <meta property="og:locale" content="zh_TW">
-  <meta property="og:image" content="https://kaibaboy.com.tw/assets/og-image.png">
+  <meta property="og:image" content="https://kaibaboy.com.tw/assets/og-hippo-eyes.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="河馬眼睛：拍成分，吃得更健康">
+  <meta property="og:site_name" content="海馬博一">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
@@ -30,10 +35,10 @@
       <svg class="logo-mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g transform="translate(4 1)"><path d="M 10 18 C 16 14, 21 10, 28 8 C 35 6, 41 10, 41 17 C 41 24, 36 28, 33 33 C 30 37.5, 29 41, 30.5 45.5 C 32.5 51.5, 40 54, 44.5 49.5 C 48 45.5, 46 39, 40.5 40" fill="none" stroke="#1E6B33" stroke-width="5.5" stroke-linecap="round"/><circle cx="28" cy="15.5" r="2.5" fill="#1E6B33"/></g></svg>
       <span class="brand-text">海馬博一</span>
     </a>
-    <button class="nav-toggle" aria-label="開啟選單" aria-expanded="false">
+    <button class="nav-toggle" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="site-nav">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg>
     </button>
-    <nav class="site-nav" aria-label="主選單">
+    <nav class="site-nav" id="site-nav" aria-label="主選單">
       <a href="/#services">服務項目</a>
       <a href="/hippo-eyes/">河馬眼睛</a>
       <a href="/#about">關於我們</a>
@@ -44,95 +49,80 @@
 </header>
 
 <main id="main">
-  <section class="page-hero">
-    <div class="container narrow">
-      <h1>支援中心</h1>
-    </div>
-  </section>
-
   <section class="section">
     <div class="container narrow">
-      <h2 class="section-title small">聯絡我們</h2>
-      <dl class="info-list">
-        <div><dt>支援信箱</dt><dd><a href="mailto:dev@kaibaboy.com.tw">dev@kaibaboy.com.tw</a></dd></div>
-        <div><dt>回覆時間</dt><dd>一般於 3 個工作天內（不含例假日與國定假日）</dd></div>
-        <div><dt>開發者</dt><dd>海馬博一有限公司（Kaiba Boy Co., Ltd.）</dd></div>
-        <div><dt>統一編號</dt><dd>60467315</dd></div>
-        <div><dt>公司地址</dt><dd>新北市土城區中央路3段87號5樓之1<br><span lang="en">5F.-1, No. 87, Sec. 3, Zhongyang Rd., Tucheng Dist., New Taipei City 236, Taiwan</span></dd></div>
-        <div><dt>官方網站</dt><dd><a href="https://kaibaboy.com.tw/">https://kaibaboy.com.tw/</a></dd></div>
-      </dl>
-      <a class="btn btn-primary" href="mailto:dev@kaibaboy.com.tw">寫信</a>
+      <h1 class="section-title">支援中心</h1>
+      <p class="section-lead">先看看<a href="#faq">常見問題</a>。沒找到答案，就寫信給我們，一般於 3 個工作天內回覆。</p>
+      <div class="actions"><a class="btn" data-ink="button" href="mailto:dev@kaibaboy.com.tw"><span>寫信給我們</span></a></div>
 
-      <h3 class="sub">回報問題時請附上</h3>
+      <h2 class="sub">在 App 裡回報問題</h2>
+      <p>到「我 → 設定 → 問題回報」，可以附 3 張圖，我們回覆時會通知您。</p>
+      <h2 class="sub">寫信回報時請附上</h2>
       <ol class="plain-list">
-        <li><strong>裝置型號與系統版本</strong>（例如 iPhone 15、iOS 18.5）</li>
-        <li><strong>App 版本</strong>（不確定可略過）</li>
-        <li><strong>操作步驟</strong>與實際發生的狀況</li>
-        <li><strong>畫面截圖</strong>，有錯誤訊息請一併截圖</li>
-        <li>辨識或分級結果有問題時，附上該食品營養標示的照片</li>
+        <li><strong>iPhone 型號與 iOS 版本</strong>（在「設定 → 一般 → 關於本機」看得到）</li>
+        <li><strong>做了什麼、發生什麼</strong></li>
+        <li><strong>畫面截圖</strong></li>
+        <li>掃描結果有問題時，附上成分表與營養標示的照片</li>
       </ol>
     </div>
   </section>
 
-  <section class="section alt" id="faq">
+  <section class="section" id="faq">
     <div class="container narrow">
       <h2 class="section-title">常見問題</h2>
-      <div class="faq-list">
-        <details class="faq-item">
-          <summary>河馬眼睛是什麼？可以幫我做什麼？</summary>
-          <div class="faq-body"><p>河馬眼睛是海馬博一推出的 iPhone App，已在 App Store 上架（另有功能對齊的網頁版）。用手機拍下食品包裝背面的成分表與營養標示（或從相簿選取照片），AI 會自動辨識全部成分，以紅、黃、綠燈三級燈號與逐項成分風險說明呈現，還能依您與家人設定的過敏原清單逐項提醒，並推薦同類的綠燈替代品，作為日常選購的參考工具。</p></div>
-        </details>
-        <details class="faq-item">
-          <summary>需要註冊帳號嗎？</summary>
-          <div class="faq-body"><p>需要。掃描與個人化功能（過敏原提醒、掃描紀錄、收藏）需要帳號，讓您的紀錄能在裝置間同步。iOS App 提供三種登入方式：Email 註冊、Google 帳號登入，以及「使用 Apple 帳號登入」——選擇 Apple 登入時可勾選「隱藏我的電子郵件」，我們只會收到 Apple 產生的私密轉寄位址（網頁版目前支援 Email 與 Google 兩種）。部分公開內容（如綠燈清單網頁版）不需登入即可瀏覽。帳號資料的處理方式請見<a href="/hippo-eyes/privacy/">河馬眼睛隱私權政策</a>。</p></div>
-        </details>
-        <details class="faq-item">
-          <summary>紅黃綠燈是怎麼判定的？</summary>
-          <div class="faq-body"><p>燈號由 AI 模型依本公司設計的評級規則綜合判讀，採「添加物優先、營養其次」原則：含人工甜味劑、合成色素、氫化油脂等高風險添加物給紅燈；含防腐劑、未標明的「香料」等需留意成分，或營養標示依 Nutri-Score（2023 版）算出的營養分級為 D、E 級時給黃燈；成分單純且營養分級在 A 到 C 級才給綠燈。營養再差最多只會讓燈號變黃，紅燈只留給高風險成分。只要含酒就是紅燈，包括用了米酒、味醂，或醬油、香草精裡含酒精的食品；照片沒拍到成分表時無法確認添加物，會先給黃燈並請您補拍；沒拍到營養標示時，這次只看成分，結果中也會提醒您。AI 判讀完成後，系統還會以程式再核對一次：人工甜味劑、合成色素、氫化油脂與含酒的成分一經辨識就判為紅燈，未標明內容的「香料」至少判為黃燈，AI 寫出的「含味精」「香料未展開」這類說法也必須在成分清單找得到根據。規則設計參考衛福部及相關公開衛教資訊的紅綠燈概念，詳見<a href="/hippo-eyes/#standard">紅黃綠燈分級標準說明</a>。</p></div>
-        </details>
-        <details class="faq-item">
-          <summary>標示沒寫清楚，也會告訴我嗎？</summary>
-          <div class="faq-body"><p>會。除了燈號，AI 也會檢查這張標示寫得夠不夠清楚，例如成分疑似沒有列完、包裝上的宣稱與成分互相矛盾、關鍵資訊沒有標示，或只寫「香料」而沒有寫明內容；有疑點就寫在結果裡。<strong>這跟紅黃綠燈是兩件事</strong>——標示寫得完整的商品不一定是綠燈，紅燈商品的標示也可能毫無疑點，請分開參考。此判讀同樣由 AI 依包裝照片（綠燈清單則依收錄的成分表）產生，僅供參考，完整標示請以實際包裝與官方資訊為準。</p></div>
-        </details>
-        <details class="faq-item">
-          <summary>使用時需要連接網路嗎？</summary>
-          <div class="faq-body"><p>需要。成分辨識由伺服器端的 AI 模型進行，掃描時必須連接網路；離線時無法掃描，但仍可瀏覽已載入的內容。</p></div>
-        </details>
-        <details class="faq-item">
-          <summary>有沒有更快開始掃描的方法？</summary>
-          <div class="faq-body"><p>iPhone App 有三種捷徑：把「開始掃描」小工具加到主畫面；對 Siri 說「用河馬眼睛開始掃描」；或在照片 App（或其他能分享圖片的 App）打開成分表照片，按「分享」→「河馬眼睛」，App 會直接開始分析那張照片。網頁版則可以安裝到手機主畫面，像 App 一樣開啟。</p></div>
-        </details>
-        <details class="faq-item">
-          <summary>河馬眼睛會傳送通知嗎？</summary>
-          <div class="faq-body"><p>iPhone App 會在您第一次成功掃描後，詢問是否允許通知。允許後，您會收到掃描在背景完成的提醒、每天晚上的食安文章提醒、每週日的一週掃描回顧，以及系統公告與問題回報回覆的推播，未讀通知數也會顯示在 App 圖示上。每日提醒與一週回顧可在 App「我 → 設定」（1.0.15 以前的版本為「帳戶」頁）的「食安文章提醒」關閉；所有通知都可在 iPhone「設定 → 通知 → 河馬眼睛」關閉，不影響掃描功能。網頁版目前不會傳送推播通知。</p></div>
-        </details>
-        <details class="faq-item">
-          <summary>我拍的照片會被上傳或保存嗎？</summary>
-          <div class="faq-body"><p>會。照片會以加密連線上傳至伺服器進行 AI 辨識，分析完成後與結果一併保存在您帳號的雲端掃描紀錄中，方便您回顧查詢；照片以不可猜測的專屬連結儲存，綠燈清單等公開內容不會顯示您的身分與原始照片。只有在您主動分享某筆結果時，分享頁才會顯示那次的照片（另存的副本），但不會顯示您的帳號、顯示名稱與過敏原設定。您可於 iOS App（我 → 紀錄；1.0.15 以前的版本為帳戶 → 掃描紀錄）或網頁版逐筆刪除掃描紀錄（分享的照片副本會一併刪除），也可於 App 內直接刪除整個帳號，或來信請求刪除。我們不會出售您的影像，也不會將其用於廣告。詳情請見<a href="/hippo-eyes/privacy/">河馬眼睛隱私權政策</a>。</p></div>
-        </details>
-        <details class="faq-item">
-          <summary>掃描需要付費嗎？</summary>
-          <div class="faq-body"><p>App 免費下載，目前每天有 5 次掃描額度，不需使用點數；超過後每次掃描使用 1 點（點數可在 App 內購買，也能透過邀請好友、閱讀食安文章取得），或訂閱 Hippo Plus——訂閱期間無限掃描（不消耗點數），並可使用家庭檔案（為最多 3 位家人各自建立過敏原與避免清單）、成分深入解說、替代品依通路篩選、各類營養排行全部分類，以及掃描結果的營養分數。綠燈清單、替代品推薦與排行榜前三類則是所有使用者都能使用，不需訂閱。訂閱與點數包透過 Apple 應用程式內購買（僅限 iOS App 內），實際方案與價格以 App 內顯示為準。</p></div>
-        </details>
-        <details class="faq-item">
-          <summary>燈號結果可以當作醫療或營養建議嗎？</summary>
-          <div class="faq-body"><p>不行。燈號由 AI 模型依本公司設計的評級規則判讀，規則設計參考公開衛教資訊，僅供選購時的一般性參考，不構成醫療、營養治療或疾病預防之建議。紅燈也不代表該食品不安全或不合法，僅表示含有建議留意的成分。不同年齡與健康狀況的營養需求不同，有特殊飲食需求（如糖尿病、腎臟病、高血壓）者，請諮詢醫師或營養師。</p></div>
-        </details>
-        <details class="faq-item">
-          <summary>河馬眼睛支援哪些裝置？</summary>
-          <div class="faq-body"><p>iOS App 支援配備相機、iOS 17.0 以上的 iPhone（不含 iPad 專屬版本）。另提供功能對齊的網頁版（app.littlehippobread.com.tw），可於手機或電腦瀏覽器使用並安裝至主畫面；Android 使用者可透過網頁版使用，原生 Android App 目前尚無確定時程。</p></div>
-        </details>
-        <details class="faq-item">
-          <summary>如何下載河馬眼睛？</summary>
-          <div class="faq-body"><p>iPhone 用戶請至 <a href="https://apps.apple.com/app/apple-store/id6789447915?pt=129139566&ct=site-support-faq&mt=8" target="_blank" rel="noopener">App Store</a> 搜尋「河馬眼睛」或直接點選連結下載（需 iOS 17 以上）。Android 與電腦用戶可使用功能對齊的<a href="https://app.littlehippobread.com.tw/" target="_blank" rel="noopener">網頁版</a>，並可安裝到主畫面。如有合作或試用需求，歡迎來信 <a href="mailto:dev@kaibaboy.com.tw">dev@kaibaboy.com.tw</a>。</p></div>
-        </details>
+
+      <h3 class="faq-group">開始使用</h3>
+      <div class="faq-list" data-ink="card">
+        <details class="faq-item"><summary>河馬眼睛是什麼？</summary><div class="faq-body"><p>河馬眼睛是海馬博一推出的 iPhone App，可在 App Store 免費下載。</p><p>拍下食品的成分表，就會看到綠燈「安全」、黃燈「注意」或紅燈「避免」，要留意的成分各有一句原因。設定過敏原後，掃到會大字提醒；黃燈和紅燈會列出同類的綠燈替代品。結果僅供選購參考。</p></div></details>
+        <details class="faq-item" id="faq-devices"><summary>支援哪些手機？怎麼下載？</summary><div class="faq-body"><p>支援 iOS 17.0 以上的 iPhone，請到 <a href="https://apps.apple.com/app/apple-store/id6789447915?pt=129139566&amp;ct=site-support-faq&amp;mt=8" target="_blank" rel="noopener">App Store</a> 下載。沒有 iPad 專屬版本，目前也沒有 Android App。</p><p>用手機或電腦的瀏覽器，不用登入也能看<a href="https://app.littlehippobread.com.tw/green-list" target="_blank" rel="noopener">綠燈清單</a>、<a href="https://app.littlehippobread.com.tw/guide" target="_blank" rel="noopener">選購整理</a>、<a href="https://app.littlehippobread.com.tw/ingredient-database" target="_blank" rel="noopener">成分字典</a>和<a href="https://app.littlehippobread.com.tw/ingredient-knowledge" target="_blank" rel="noopener">食安文章</a>。</p></div></details>
+        <details class="faq-item"><summary>需要註冊帳號嗎？</summary><div class="faq-body"><p>需要。掃描、過敏提醒、紀錄和收藏都要登入，換手機也看得到。登入方式有三種：Apple、Google、Email。用 Apple 登入可以選「隱藏我的電子郵件」，我們只會收到 Apple 產生的轉寄信箱。</p><p>還沒登入時，按「先試一次」可以看一份示範結果。帳號資料的處理方式請見<a href="/hippo-eyes/privacy/">河馬眼睛隱私權政策</a>。</p></div></details>
+        <details class="faq-item"><summary>成分表和營養標示在不同面，怎麼拍？</summary><div class="faq-body"><p>先拍成分表那一面。剛掃完的結果頁寫「沒拍到營養標示」時，按「補拍」拍另一面，會合併成同一份結果，最多 3 張。從相簿選也是一次一張。沒有訂閱 Hippo Plus 時，補拍也算一次掃描。</p></div></details>
+        <details class="faq-item"><summary>有沒有更快開始掃描的方法？</summary><div class="faq-body"><ul><li>把「開始掃描」小工具加到主畫面。</li><li>對 Siri 說「用河馬眼睛開始掃描」。</li><li>在照片 App 打開成分表照片，按「分享」→「河馬眼睛」，會直接開始分析，一次一張。</li><li>LINE 裡的照片：長按照片 →「分享」→「其他應用程式」→「河馬眼睛」。</li></ul></div></details>
+        <details class="faq-item"><summary>需要連接網路嗎？</summary><div class="faq-body"><p>掃描需要網路。沒有網路時，仍可看之前載入過的內容。</p></div></details>
+      </div>
+
+      <h3 class="faq-group">看懂結果</h3>
+      <div class="faq-list" data-ink="card">
+        <details class="faq-item" id="faq-lights"><summary>紅黃綠燈是怎麼判定的？</summary><div class="faq-body"><p>先看添加物，再看營養。</p><p><strong>紅燈</strong>：有建議避免的成分，例如人工甜味劑、合成色素、氫化油脂、酒，或台灣禁用、歐盟禁用或沒有核准的添加物。</p><p><strong>黃燈</strong>：有需要留意的成分，例如味精、防腐劑、棕櫚油、沒寫明是什麼的「香料」，或營養分級（Nutri-Score 2023 版）在 D、E。</p><p>都沒有，就是<strong>綠燈</strong>。營養再差，最多到黃燈。燈號不看過敏，過敏會另外用大字提醒。</p><p>調味料、食用油和成分單純的起司只看成分。沒拍到營養標示時也只看成分，結果會寫明。沒讀到成分表時，會請您再拍一張。</p><p>AI 判讀之後，程式會再核對一次。完整規則請看<a href="/hippo-eyes/#standard">紅黃綠燈分級標準</a>。</p></div></details>
+        <details class="faq-item" id="faq-allergy"><summary>「過敏」和「過敏？」差在哪裡？</summary><div class="faq-body"><p>「過敏」：成分或包裝寫明含有您設定的過敏原。</p><p>「過敏？」：包裝寫的是「同廠生產」「可能含有」這類話，不確定有沒有，會附上那句原文讓您自己決定。</p><p>過敏原在「我 → 過敏與避免」設定。免費時全家共用一份清單，每個人各一份是 Hippo Plus。</p><p>AI 可能看錯或漏看，購買前請再看一次包裝；嚴重過敏請依醫師指示。</p></div></details>
+        <details class="faq-item"><summary>標示沒寫清楚，也會告訴我嗎？</summary><div class="faq-body"><p>會。成分疑似沒列完、宣稱跟成分矛盾、只寫「香料」沒寫明內容，都會寫在結果裡。</p><p>其中只有「香料沒寫明內容」會影響燈號，是黃燈。標示寫得完整不一定是綠燈，紅燈商品的標示也可能沒有疑點。這也是 AI 依照片判讀，請以實際包裝為準。</p></div></details>
+        <details class="faq-item"><summary>燈號可以當作醫療或營養建議嗎？</summary><div class="faq-body"><p>不行。燈號只供選購時參考，不是醫療、營養治療或疾病預防的建議。紅燈也不代表該食品不安全或不合法。有糖尿病、腎臟病、高血壓等特殊飲食需求者，請問醫師或營養師。</p></div></details>
+      </div>
+
+      <h3 class="faq-group">綠燈清單與排行</h3>
+      <div class="faq-list" data-ink="card">
+        <details class="faq-item" id="faq-list"><summary>綠燈清單的商品怎麼來的？</summary><div class="faq-body"><p>我們從各通路與品牌官網整理，每一件都核對過成分，查得到營養標示的也一起核對，目前約 5,000 件。使用者掃到的綠燈商品，核對後也可能收進來。</p><p>營養分級在 D、E（多半是糖、鈉、飽和脂肪或熱量偏高），或香料沒寫明內容的，不收。調味料、食用油和起司只看成分，沒加糖的果乾不看糖。</p><p>查不到營養標示的，只看成分，App 的商品頁會寫「沒有資料」；沒有標示的果汁不收。</p><p>我們自己也賣麵包、保健品，也開團購。團購商品會標「團購」，在同類替代品裡會排在前面，但燈號不看是誰家的。</p><p>清單只看包裝標示，不保證用料品質或功效，購買前請看實際包裝。</p></div></details>
+        <details class="faq-item" id="faq-ranking"><summary>各類營養排行怎麼排？</summary><div class="faq-body"><p>只跟同類商品比。綠燈排前面，燈號一樣再比營養分數，分數也一樣就並列。</p><p>營養分數用 Nutri-Score（2023 版）算：熱量、糖、飽和脂肪、鈉越多分數越低，蛋白質、膳食纖維、蔬果豆類越多分數越高。只看成分表和營養標示，不看產地、製程、口味、價格，也沒有檢驗資料。</p><p>完整排行在 iPhone App，前三類所有人都能看，全部分類是 Hippo Plus。</p></div></details>
+      </div>
+
+      <h3 class="faq-group">照片、通知與帳號</h3>
+      <div class="faq-list" data-ink="card">
+        <details class="faq-item" id="faq-photo"><summary>我拍的照片會被上傳或保存嗎？</summary><div class="faq-body"><p>會。照片加密傳到伺服器給 AI 辨識，分析完跟結果一起存在您帳號的紀錄裡。</p><p>只有您主動分享某筆結果時，分享頁才會顯示那次的照片，不會顯示您的帳號、顯示名稱與過敏原設定。</p><p>我們不會出售您的照片，也不會拿去做廣告。詳情請見<a href="/hippo-eyes/privacy/">河馬眼睛隱私權政策</a>。</p></div></details>
+        <details class="faq-item" id="faq-delete"><summary>怎麼刪除紀錄或帳號？</summary><div class="faq-body"><p>刪一筆紀錄：到「我 → 紀錄」，按那筆右邊的垃圾桶。分享出去的照片也會一起刪除。</p><p>刪帳號：到「我 → 設定 → 刪除帳號」。也可以來信請我們刪除。</p><p>刪除帳號不會自動取消 Hippo Plus，請另外到 iPhone「設定 → Apple 帳號 → 訂閱」取消。</p></div></details>
+        <details class="faq-item" id="faq-notify"><summary>河馬眼睛會傳送通知嗎？</summary><div class="faq-body"><p>要不要由您決定。第一次掃出結果後，App 會問要不要每晚收一篇食安文章，按「開啟」才會跳出 iPhone 的通知詢問。</p><p>開啟後會收到：掃描在背景完成或沒有完成、每晚 10 點左右的食安文章、掃過的商品有新的綠燈替代品、問題回報的回覆、帳號通知（例如邀請親友拿到點數）、系統公告，以及新版本提醒。</p><p>不想收文章，到「我 → 設定」關掉「食安文章提醒」。所有通知都可在 iPhone「設定 → 通知 → 河馬眼睛」關閉，不影響掃描。</p></div></details>
+      </div>
+
+      <h3 class="faq-group">點數與 Hippo Plus</h3>
+      <div class="faq-list" data-ink="card">
+        <details class="faq-item" id="faq-price"><summary>掃描需要付費嗎？</summary><div class="faq-body"><p>App 免費下載，目前每天有 5 次掃描額度，隔天補滿。用完之後，每次掃描用 1 點。</p><p>綠燈清單、成分字典、食安文章、掃描紀錄與收藏都免費；替代品免費看 6 件，各類營養排行免費看前三類。</p><p>訂閱 Hippo Plus 後無限掃描，不消耗點數，另外還有家庭檔案（全家 4 人，每人一份過敏與避免清單）、成分深入解說、更多替代品並可依通路篩選、各類營養排行全部分類、掃描結果的營養分數。訂閱與點數包只能在 iPhone App 內購買，方案與價格以 App 內顯示為準。</p></div></details>
+        <details class="faq-item" id="faq-points"><summary>點數怎麼拿？</summary><div class="faq-body"><ul><li>在 iPhone App 內購買。</li><li>邀請親友：到「我 → 邀請親友」把連結傳出去。朋友用連結註冊就有點數，他完成第一次掃描後您也有。</li><li>把當天的食安文章讀完。</li></ul><p>點數不會過期，也不能轉讓。每次拿到幾點，以 App 內顯示為準。</p></div></details>
+        <details class="faq-item" id="faq-cancel"><summary>怎麼取消 Hippo Plus？</summary><div class="faq-body"><p>到 iPhone 的「設定 → Apple 帳號 → 訂閱」取消，請在當期結束至少 24 小時前完成。取消後仍可用到當期結束，原本的點數會留著。刪除 App 或刪除帳號都不會取消訂閱。</p><p>退款由 Apple 處理，請到 <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a> 申請。</p></div></details>
+        <details class="faq-item" id="faq-restore"><summary>付了款，Plus 還沒開通怎麼辦？</summary><div class="faq-body"><p>不用再買一次。請打開 App 的 Hippo Plus 頁，按「恢復購買」。過幾分鐘還是沒開通，請寫信到 <a href="mailto:dev@kaibaboy.com.tw">dev@kaibaboy.com.tw</a>。</p></div></details>
       </div>
     </div>
   </section>
 
   <section class="section">
-    <div class="container narrow center">
-      <p class="fine">AI 經營工具、數據分析、聊天機器人或股市回測分析的企業服務，也歡迎寫信到 <a href="mailto:dev@kaibaboy.com.tw">dev@kaibaboy.com.tw</a>。</p>
+    <div class="container narrow">
+      <h2 class="sub">公司資料</h2>
+      <dl class="info-list" data-ink="card">
+        <div><dt>支援信箱</dt><dd><a href="mailto:dev@kaibaboy.com.tw">dev@kaibaboy.com.tw</a></dd></div>
+        <div><dt>回覆時間</dt><dd>一般於 3 個工作天內（不含例假日與國定假日）</dd></div>
+        <div><dt>開發者</dt><dd>海馬博一有限公司（Kaiba Boy Co., Ltd.）</dd></div>
+        <div><dt>統一編號</dt><dd>60467315</dd></div>
+        <div><dt>公司地址</dt><dd>新北市土城區中央路3段87號5樓之1<br><span lang="en">5F.-1, No. 87, Sec. 3, Zhongyang Rd., Tucheng Dist., New Taipei City 236, Taiwan</span></dd></div>
+      </dl>
+      <p class="fine">AI 經營工具、數據分析、聊天機器人或股市回測分析的企業服務，也歡迎寫信來。</p>
     </div>
   </section>
 </main>
@@ -143,11 +133,12 @@
       <a href="/">首頁</a><a href="/hippo-eyes/">河馬眼睛</a><a href="/support/">支援中心</a><a href="/hippo-eyes/privacy/">河馬眼睛隱私權政策</a><a href="/hippo-eyes/terms/">河馬眼睛使用條款</a><a href="/privacy/">網站隱私權政策</a><a href="/terms/">網站使用條款</a>
     </nav>
     <p class="footer-legal">海馬博一有限公司　統一編號 60467315　新北市土城區中央路3段87號5樓之1　<a href="mailto:dev@kaibaboy.com.tw">dev@kaibaboy.com.tw</a></p>
-    <p class="footer-legal" lang="en">Kaiba Boy Co., Ltd. — AI business tools, data analytics, chatbots and the “Hippo Eyes” iOS app. 5F.-1, No. 87, Sec. 3, Zhongyang Rd., Tucheng Dist., New Taipei City 236, Taiwan</p>
+    <p class="footer-legal" lang="en">Kaiba Boy Co., Ltd. AI business tools, data analytics, chatbots and the “Hippo Eyes” iOS app. 5F.-1, No. 87, Sec. 3, Zhongyang Rd., Tucheng Dist., New Taipei City 236, Taiwan</p>
     <p class="footer-legal">© <span data-year>2026</span> 海馬博一有限公司 Kaiba Boy Co., Ltd. All rights reserved.</p>
   </div>
 </footer>
 
 <script src="/assets/js/main.js"></script>
+<script src="/assets/js/ink.js"></script>
 </body>
 </html>
