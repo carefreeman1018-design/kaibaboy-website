@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#FAF5EC">
+  <meta name="theme-color" content="#FCFBF7">
   <title>海馬博一 KaibaBoy｜AI 經營工具・數據分析・聊天機器人開發</title>
   <meta name="description" content="海馬博一是來自台灣的 AI 應用開發團隊，為辦公室與中小企業打造 AI 經營工具、數據分析、聊天機器人與股市回測分析服務，並開發食品健康判讀 App「河馬眼睛」。">
   <link rel="canonical" href="https://kaibaboy.com.tw/">
@@ -13,12 +13,17 @@
   <meta property="og:url" content="https://kaibaboy.com.tw/">
   <meta property="og:locale" content="zh_TW">
   <meta property="og:image" content="https://kaibaboy.com.tw/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="海馬博一：把 AI 做進日常">
+  <meta property="og:site_name" content="海馬博一">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/style.css">
   <script type="application/ld+json">
   {
@@ -51,10 +56,10 @@
       <svg class="logo-mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g transform="translate(4 1)"><path d="M 10 18 C 16 14, 21 10, 28 8 C 35 6, 41 10, 41 17 C 41 24, 36 28, 33 33 C 30 37.5, 29 41, 30.5 45.5 C 32.5 51.5, 40 54, 44.5 49.5 C 48 45.5, 46 39, 40.5 40" fill="none" stroke="#1E6B33" stroke-width="5.5" stroke-linecap="round"/><circle cx="28" cy="15.5" r="2.5" fill="#1E6B33"/></g></svg>
       <span class="brand-text">海馬博一</span>
     </a>
-    <button class="nav-toggle" aria-label="開啟選單" aria-expanded="false">
+    <button class="nav-toggle" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="site-nav">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg>
     </button>
-    <nav class="site-nav" aria-label="主選單">
+    <nav class="site-nav" id="site-nav" aria-label="主選單">
       <a href="/#services">服務項目</a>
       <a href="/hippo-eyes/">河馬眼睛</a>
       <a href="/#about">關於我們</a>
@@ -65,133 +70,68 @@
 </header>
 
 <main id="main">
-  <section class="hero-v2">
-    <div class="container">
-      <div>
-        <h1 class="display">把 AI<br>做進<span class="grad">日常</span>。</h1>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1>把 AI<br>做進日常</h1>
         <p class="lead">海馬博一為中小企業打造經營工具、數據分析與聊天機器人，也做了自己的 App「河馬眼睛」。</p>
         <div class="actions">
-          <a class="btn btn-primary" href="#contact">聯絡我們</a>
+          <a class="btn" data-ink="button" href="#contact"><span>聯絡我們</span></a>
           <a class="link" href="/hippo-eyes/">認識河馬眼睛</a>
         </div>
       </div>
       <div class="seahorse-art" aria-hidden="true">
-        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><g transform="translate(4 1)"><path class="sh-path" pathLength="150" d="M 10 18 C 16 14, 21 10, 28 8 C 35 6, 41 10, 41 17 C 41 24, 36 28, 33 33 C 30 37.5, 29 41, 30.5 45.5 C 32.5 51.5, 40 54, 44.5 49.5 C 48 45.5, 46 39, 40.5 40"/><circle class="sh-eye" cx="28" cy="15.5" r="2.5"/></g></svg>
+        <svg viewBox="8 4 48 52" xmlns="http://www.w3.org/2000/svg"><g transform="translate(4 1)"><path d="M 10 18 C 16 14, 21 10, 28 8 C 35 6, 41 10, 41 17 C 41 24, 36 28, 33 33 C 30 37.5, 29 41, 30.5 45.5 C 32.5 51.5, 40 54, 44.5 49.5 C 48 45.5, 46 39, 40.5 40" fill="none" stroke="#1E6B33" stroke-width="5.5" stroke-linecap="round"/><circle cx="28" cy="15.5" r="2.5" fill="#1E6B33"/></g></svg>
       </div>
     </div>
   </section>
 
   <section class="section" id="services">
     <div class="container">
-      <h2 class="display-md">我們的服務</h2>
-      <div class="bento">
-        <article class="b-tile span-4">
-          <p class="b-kicker">AI 經營工具</p>
-          <h3 class="b-title">例行工作，交給 AI。</h3>
-          <p class="b-text">文件整理、行政庶務、日常營運裡重複的事，依您的實際流程量身打造。</p>
-          <div class="b-visual mini-doc" aria-hidden="true">
-            <div>整理本月報價單<span>完成</span></div>
-            <div>彙整客戶來信重點<span>完成</span></div>
-            <div>產生週報草稿<span>完成</span></div>
-          </div>
-        </article>
-        <article class="b-tile span-2">
-          <p class="b-kicker">數據分析</p>
-          <h3 class="b-title">資料，變成決策依據。</h3>
-          <p class="b-text">把散落各處的營運資料整理成看得懂的報表。</p>
-          <div class="b-visual mini-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-        </article>
-        <article class="b-tile span-2">
-          <p class="b-kicker">聊天機器人</p>
-          <h3 class="b-title">全天候回覆。</h3>
-          <p class="b-text">依您的業務內容訓練，回答客戶與同事的問題。</p>
-          <div class="b-visual mini-chat" aria-hidden="true">
-            <p class="q">週六有營業嗎？</p>
-            <p class="a">有的，週六 10:00–18:00 照常營業。</p>
-          </div>
-        </article>
-        <article class="b-tile span-4">
-          <p class="b-kicker">股市回測分析</p>
-          <h3 class="b-title">用歷史資料，檢驗策略。</h3>
-          <p class="b-text">把策略研究系統化、數據化。</p>
-          <div class="b-visual mini-line" aria-hidden="true">
-            <svg viewBox="0 0 600 130" preserveAspectRatio="none"><defs><linearGradient id="lineFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1E6B33" stop-opacity="0.18"/><stop offset="1" stop-color="#1E6B33" stop-opacity="0"/></linearGradient></defs><line class="grid" x1="0" y1="32" x2="600" y2="32"/><line class="grid" x1="0" y1="72" x2="600" y2="72"/><line class="grid" x1="0" y1="112" x2="600" y2="112"/><path class="area" d="M0 100 C 60 92, 90 96, 140 80 S 230 88, 280 64 S 380 70, 430 46 S 540 40, 600 22 L 600 130 L 0 130 Z"/><path class="ln" d="M0 100 C 60 92, 90 96, 140 80 S 230 88, 280 64 S 380 70, 430 46 S 540 40, 600 22"/></svg>
-          </div>
-          <p class="fine b-fine">僅供資料分析與回測，不提供任何投資建議；歷史回測結果不代表未來績效、不保證獲利。</p>
-        </article>
+      <h2 class="section-title">我們的服務</h2>
+      <div class="duo">
+        <article class="card" data-ink="card"><img class="icon" src="/assets/art/icon-document.webp" alt="" width="36" height="36"><h3>AI 經營工具</h3><p>文件整理、行政庶務、日常營運裡重複的事，依您的實際流程量身打造。</p></article>
+        <article class="card" data-ink="card"><img class="icon" src="/assets/art/icon-list.webp" alt="" width="36" height="36"><h3>數據分析</h3><p>把散落各處的營運資料，整理成看得懂的報表。</p></article>
+        <article class="card" data-ink="card"><img class="icon" src="/assets/art/icon-speech.webp" alt="" width="36" height="36"><h3>聊天機器人</h3><p>依您的業務內容訓練，全天候回答客戶與同事的問題。</p></article>
+        <article class="card" data-ink="card"><img class="icon" src="/assets/art/icon-chart.webp" alt="" width="36" height="36"><h3>股市回測分析</h3><p>用歷史資料檢驗策略，把研究系統化、數據化。</p><p class="fine">僅供資料分析與回測，不提供任何投資建議；歷史回測結果不代表未來績效、不保證獲利。</p></article>
       </div>
     </div>
   </section>
 
-  <section class="section night" id="hippo">
-    <div class="container center">
-      <div class="product-mark"><img class="app-icon" src="/assets/app-icon.png" alt="" width="56" height="56"><span>河馬眼睛</span></div>
-      <h2 class="display">這一包，<br><span class="grad-night">適合帶回家嗎？</span></h2>
-      <p class="body-lg" style="max-width:30em;margin:0 auto">拍下成分表，AI 幾秒內用紅、黃、綠燈告訴您，還會依過敏原清單提醒。</p>
-      <div class="actions">
-        <a class="link" href="/hippo-eyes/">了解更多</a>
-        <a class="link" href="https://apps.apple.com/app/apple-store/id6789447915?pt=129139566&amp;ct=site-home&amp;mt=8" target="_blank" rel="noopener">下載</a>
-      </div>
-      <div class="stage">
-        <div class="float f1" aria-hidden="true"><div class="stamp stamp-pop"><b>安全</b></div></div>
-        <div class="float f2" aria-hidden="true"><div class="float-card"><i></i>寶寶　✓ OK</div></div>
-        <div class="float f3" aria-hidden="true"><div class="stamp caution stamp-pop"><b>注意</b></div></div>
-        <div class="float f4" aria-hidden="true"><div class="stamp alert stamp-pop"><b>避免</b></div></div>
-        <div class="phone" role="img" aria-label="河馬眼睛 App 掃描結果頁示意：安全印章、風險色帶、成分分析與家人標記">
-          <div class="phone-screen">
-            <div class="phone-notch"></div>
-            <div class="mock-nav" aria-hidden="true">
-              <i class="mock-circle">‹</i>
-              <span><i class="mock-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></i><i class="mock-circle">♡</i></span>
-            </div>
-            <div class="mock-title">鮮乳優格</div>
-            <div class="mock-card">
-              <div class="mock-verdict-row">
-                <div class="stamp"><b>安全</b></div>
-                <p class="mock-summary">成分單純，標示完整。</p>
-              </div>
-              <div class="risk-band" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-              <div class="mock-legend"><span>安全 7</span><span class="c">注意 0</span><span class="a">避免 0</span></div>
-            </div>
-            <div class="mock-note"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l8 3.5v5.2c0 5-3.4 9.1-8 10.8-4.6-1.7-8-5.8-8-10.8V5.5L12 2zm-1.2 13.3l5.6-5.6-1.4-1.4-4.2 4.2-2-2-1.4 1.4 3.4 3.4z"/></svg>標示完整透明，次要成分也誠實列出</div>
-            <div class="mock-card">
-              <div class="mock-section-title">成分分析 · 7 項</div>
-              <div class="mock-row"><span>生乳</span><em class="chip">安全</em></div>
-              <div class="mock-row"><span>乳酸菌</span><em class="chip">安全</em></div>
-            </div>
-            <div class="mock-card">
-              <div class="mock-section-title">家人標記</div>
-              <div class="mock-row"><span>我</span><span class="mock-ok">✓ OK</span></div>
-              <div class="mock-row"><span>寶寶</span><span class="mock-ok">✓ OK</span></div>
-            </div>
-            <p class="mock-disclaimer">結果僅供參考，過敏或疾病請諮詢醫師</p>
+  <section class="section" id="hippo">
+    <div class="container">
+      <div class="feature">
+        <div class="feature-text">
+          <p class="app-name"><svg class="hippo-mark" viewBox="0 0 100 100" width="48" height="48" aria-hidden="true"><circle cx="50" cy="50" r="45.5" fill="none" stroke="#A89B85" stroke-width="1.8" stroke-dasharray="3.2 2.4"/><circle cx="50" cy="50" r="34.5" fill="#F0D080"/><g fill="#2B2620"><rect x="39.05" y="41.9" width="2.9" height="5.2" rx="1.45"/><rect x="58.05" y="41.9" width="2.9" height="5.2" rx="1.45"/><circle cx="34.5" cy="62" r="3.15"/><circle cx="65.5" cy="62" r="3.15"/></g></svg>河馬眼睛</p>
+          <h2 class="section-title"><span class="nowrap">這一包，</span><span class="nowrap">適合帶回家嗎？</span></h2>
+          <p>拍下成分表，幾秒鐘看到紅、黃、綠燈。掃到您設定的過敏原，大字直接寫「過敏」。結果僅供選購參考，購買前請再看一次包裝。</p>
+          <p>還有約 5,000 件核對過成分的綠燈商品，寫明哪裡買，涵蓋全聯、家樂福、好市多等 12 個通路。</p>
+          <div class="actions">
+            <a class="link" href="/hippo-eyes/">了解更多</a>
+            <a class="link" href="https://apps.apple.com/app/apple-store/id6789447915?pt=129139566&amp;ct=site-home&amp;mt=8" target="_blank" rel="noopener">到 App Store 下載</a>
           </div>
         </div>
-      </div>
-      <div class="stats">
-        <div class="stat"><strong>3</strong><span>種燈號，一眼看懂</span></div>
-        <div class="stat"><strong>7</strong><span>個通路的綠燈清單</span></div>
-        <div class="stat"><strong>5,000+</strong><span>件綠燈清單商品</span></div>
+        <div class="shot" data-ink="phone"><img src="/assets/app/result.webp" width="804" height="1748" loading="lazy" alt="河馬眼睛的掃描結果：大字寫「避免」，品名是草莓風味軟糖，下面列出紅色 40 號和人工香料，各有一句原因"></div>
       </div>
     </div>
   </section>
 
   <section class="section" id="about">
     <div class="container">
-      <p class="manifesto">好的技術，<br>不該只屬於<span class="grad">大企業</span>。</p>
-      <p class="body-lg" style="max-width:34em">海馬博一有限公司（Kaiba Boy Co., Ltd.）是台灣的 AI 應用開發團隊。我們把 AI 做成中小企業用得起、上手快的工具，也做成每個人買東西時用得到的 App。</p>
-      <div class="reasons">
-        <div class="reason"><div class="num">1</div><strong>解決真實問題</strong><span>從實際工作流程出發，不為技術而技術。</span></div>
-        <div class="reason"><div class="num">2</div><strong>懂中小企業</strong><span>輕量、好上手，不需要專職資訊人員。</span></div>
-        <div class="reason"><div class="num">3</div><strong>自有產品實戰</strong><span>河馬眼睛從規劃、開發到上架都由我們完成。</span></div>
-        <div class="reason"><div class="num">4</div><strong>台灣在地團隊</strong><span>用繁體中文溝通，回應快。</span></div>
-      </div>
+      <h2 class="section-title"><span class="nowrap">好的技術，</span><span class="nowrap">不該只屬於大企業</span></h2>
+      <p class="section-lead">海馬博一有限公司（Kaiba Boy Co., Ltd.）是台灣的 AI 應用開發團隊。我們把 AI 做成中小企業用得起、上手快的工具，也做成每個人買東西時用得到的 App。</p>
+      <ul class="checks two spaced" data-ink="card">
+        <li><b>從工作流程開始</b><br><span>先看您每天怎麼做事，再決定要什麼工具。</span></li>
+        <li><b>不需要專職資訊人員</b><br><span>工具輕量、好上手。</span></li>
+        <li><b>自己也做產品</b><br><span>河馬眼睛從規劃、開發到上架都由我們完成。</span></li>
+        <li><b>人在台灣</b><br><span>用繁體中文溝通。</span></li>
+      </ul>
     </div>
   </section>
 
-  <section class="section alt" id="contact">
+  <section class="section" id="contact">
     <div class="container center">
-      <h2 class="display-md">聊聊您的需求。</h2>
+      <h2 class="section-title">聊聊您的需求</h2>
       <a class="email-giant" href="mailto:dev@kaibaboy.com.tw">dev@kaibaboy.com.tw</a>
       <p class="fine">一般於 3 個工作天內回覆。河馬眼睛的使用問題，也可以先看<a href="/support/">支援中心</a>。</p>
     </div>
@@ -204,11 +144,12 @@
       <a href="/">首頁</a><a href="/hippo-eyes/">河馬眼睛</a><a href="/support/">支援中心</a><a href="/hippo-eyes/privacy/">河馬眼睛隱私權政策</a><a href="/hippo-eyes/terms/">河馬眼睛使用條款</a><a href="/privacy/">網站隱私權政策</a><a href="/terms/">網站使用條款</a>
     </nav>
     <p class="footer-legal">海馬博一有限公司　統一編號 60467315　新北市土城區中央路3段87號5樓之1　<a href="mailto:dev@kaibaboy.com.tw">dev@kaibaboy.com.tw</a></p>
-    <p class="footer-legal" lang="en">Kaiba Boy Co., Ltd. — AI business tools, data analytics, chatbots and the “Hippo Eyes” iOS app. 5F.-1, No. 87, Sec. 3, Zhongyang Rd., Tucheng Dist., New Taipei City 236, Taiwan</p>
+    <p class="footer-legal" lang="en">Kaiba Boy Co., Ltd. AI business tools, data analytics, chatbots and the “Hippo Eyes” iOS app. 5F.-1, No. 87, Sec. 3, Zhongyang Rd., Tucheng Dist., New Taipei City 236, Taiwan</p>
     <p class="footer-legal">© <span data-year>2026</span> 海馬博一有限公司 Kaiba Boy Co., Ltd. All rights reserved.</p>
   </div>
 </footer>
 
 <script src="/assets/js/main.js"></script>
+<script src="/assets/js/ink.js"></script>
 </body>
 </html>
